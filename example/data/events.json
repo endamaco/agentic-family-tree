@@ -1,0 +1,162 @@
+[
+ {
+  "id": "E001",
+  "type": "born",
+  "date": "1884-11-09",
+  "title": "Vito is born in Borgoselva",
+  "text": "Act no. 47 of 1884. His father, a woodcutter, declared the birth two days later.",
+  "grade": "Proven",
+  "sources": [
+   "S005"
+  ],
+  "people": [
+   "vito-selvani"
+  ],
+  "story": true,
+  "place": "borgoselva",
+  "artifacts": [
+   "A-BIRTH-1884"
+  ]
+ },
+ {
+  "id": "E002",
+  "type": "context",
+  "date": "1905",
+  "title": "Leaving the hills",
+  "text": "Borgoselva loses a third of its young men in ten years. This is background to an invented story, not a fact about a real village.",
+  "grade": "Probable",
+  "sources": [
+   "S009"
+  ],
+  "people": [],
+  "place": "borgoselva",
+  "story": true
+ },
+ {
+  "id": "E003",
+  "type": "work",
+  "date": "1907",
+  "title": "Vito crosses to America",
+  "text": "He told the court in 1922 that he landed in the spring of 1907. The passenger list has not been found.",
+  "grade": "Probable",
+  "sources": [
+   "S004"
+  ],
+  "people": [
+   "vito-selvani"
+  ],
+  "story": true,
+  "place": "millbrook-falls"
+ },
+ {
+  "id": "E004",
+  "type": "born",
+  "date": "1915-03-22",
+  "title": "Joseph is born",
+  "text": "Baptised as Giuseppe four weeks later.",
+  "grade": "Probable",
+  "sources": [
+   "S003"
+  ],
+  "people": [
+   "joseph-selvani",
+   "vito-selvani",
+   "filomena-tarusci"
+  ],
+  "story": true,
+  "place": "millbrook-falls",
+  "artifacts": [
+   "A-BAPTISM-1915"
+  ]
+ },
+ {
+  "id": "E005",
+  "type": "work",
+  "date": "1922-06-12",
+  "title": "Vito becomes a citizen",
+  "text": "The petition gives his birth as 9 November 1884 at Borgoselva: the key to the Italian records.",
+  "grade": "Proven",
+  "sources": [
+   "S004"
+  ],
+  "people": [
+   "vito-selvani"
+  ],
+  "story": true,
+  "place": "millbrook-falls",
+  "artifacts": [
+   "A-PETITION-1922"
+  ]
+ },
+ {
+  "id": "E006",
+  "type": "married",
+  "date": "1941-09-06",
+  "title": "Joseph marries Rose Carbonesi",
+  "text": "Known from the parish index only.",
+  "grade": "Probable",
+  "sources": [
+   "S008"
+  ],
+  "people": [
+   "joseph-selvani",
+   "rose-carbonesi"
+  ],
+  "story": false,
+  "place": "millbrook-falls"
+ },
+ {
+  "id": "E007",
+  "type": "born",
+  "date": "1948-05-14",
+  "title": "Paul is born",
+  "text": "The certificate names Joseph Selvani and Rose Carbonesi.",
+  "grade": "Proven",
+  "sources": [
+   "S002"
+  ],
+  "people": [
+   "paul-selvani"
+  ],
+  "story": true,
+  "place": "millbrook-falls",
+  "artifacts": [
+   "A-BIRTH-1948"
+  ]
+ },
+ {
+  "id": "E008",
+  "type": "died",
+  "date": "1951-04-08",
+  "title": "Vito dies",
+  "text": "He was sixty-six.",
+  "grade": "Probable",
+  "sources": [
+   "S008"
+  ],
+  "people": [
+   "vito-selvani"
+  ],
+  "story": false,
+  "place": "millbrook-falls"
+ },
+ {
+  "id": "E009",
+  "type": "died",
+  "date": "1987-01-30",
+  "title": "Joseph dies",
+  "text": "The notice says that he was “the son of the late Vito and Filomena”.",
+  "grade": "Probable",
+  "sources": [
+   "S007"
+  ],
+  "people": [
+   "joseph-selvani"
+  ],
+  "story": true,
+  "place": "millbrook-falls",
+  "artifacts": [
+   "A-NOTICE-1987"
+  ]
+ }
+]

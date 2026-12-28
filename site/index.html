@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Family archive</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="masthead"><h1 id="title"></h1></header>
+<button class="pill search-open" id="search-open" type="button"><span data-word="search.open">Search</span> <kbd id="search-key">⌘K</kbd></button>
+
+<main id="view" tabindex="-1"></main>
+
+<nav class="pill switcher" data-label="nav.label">
+  <button type="button" data-view="tree" data-word="nav.tree">Tree</button>
+  <button type="button" data-view="artifacts" data-word="nav.artifacts">Documents</button>
+  <button type="button" data-view="timeline" data-word="nav.timeline">Timeline</button>
+  <button type="button" data-view="places" data-word="nav.places">Places</button>
+  <button type="button" data-view="summary" data-word="nav.summary">Story</button>
+  <button type="button" data-view="questions" data-word="nav.questions">Questions</button>
+</nav>
+<div class="pill zoomer" id="zoomer">
+  <button type="button" data-zoom="out" data-label="zoom.out">−</button>
+  <button type="button" data-zoom="fit" data-label="zoom.fitLabel" data-word="zoom.fit">Fit</button>
+  <button type="button" data-zoom="in" data-label="zoom.in">+</button>
+  <button type="button" data-zoom="full" data-word="zoom.full">Full screen</button>
+</div>
+
+<aside class="drawer" id="drawer" hidden data-label="details"></aside>
+<div class="viewer" id="viewer" hidden role="dialog" aria-modal="true" data-label="documentImage"></div>
+<div class="search" id="search" hidden role="dialog" aria-modal="true" data-label="search.open">
+  <div class="search-box">
+    <input id="search-input" type="search" autocomplete="off" data-label="search.label">
+    <ul id="search-results"></ul>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="geo/map.js"></script>
+<script src="own-map.js"></script>
+<script src="js/lang/en.js"></script>
+<script src="js/lang/it.js"></script>
+<script src="js/kinship.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/panzoom.js"></script>
+<script src="js/drawer.js"></script>
+<script src="js/relatives.js"></script>
+<script src="js/tree.js"></script>
+<script src="js/artifacts.js"></script>
+<script src="js/timeline.js"></script>
+<script src="js/places.js"></script>
+<script src="js/summary.js"></script>
+<script src="js/questions.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

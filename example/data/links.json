@@ -1,0 +1,174 @@
+[
+ {
+  "child": "nora-selvani",
+  "parent": "paul-selvani",
+  "role": "father",
+  "grade": "Proven",
+  "reason": "Nora's own word about her own parents.",
+  "sources": [
+   "S001"
+  ]
+ },
+ {
+  "child": "nora-selvani",
+  "parent": "grace-holloran",
+  "role": "mother",
+  "grade": "Proven",
+  "reason": "Nora's own word about her own parents.",
+  "sources": [
+   "S001"
+  ]
+ },
+ {
+  "child": "tom-selvani",
+  "parent": "paul-selvani",
+  "role": "father",
+  "grade": "Probable",
+  "reason": "Told by Nora; no record seen.",
+  "sources": [
+   "S001"
+  ]
+ },
+ {
+  "child": "tom-selvani",
+  "parent": "grace-holloran",
+  "role": "mother",
+  "grade": "Probable",
+  "reason": "Told by Nora; no record seen.",
+  "sources": [
+   "S001"
+  ]
+ },
+ {
+  "child": "paul-selvani",
+  "parent": "joseph-selvani",
+  "role": "father",
+  "grade": "Proven",
+  "reason": "His birth certificate names both parents. Image read.",
+  "sources": [
+   "S002"
+  ]
+ },
+ {
+  "child": "paul-selvani",
+  "parent": "rose-carbonesi",
+  "role": "mother",
+  "grade": "Proven",
+  "reason": "His birth certificate names both parents. Image read.",
+  "sources": [
+   "S002"
+  ]
+ },
+ {
+  "child": "ray-selvani",
+  "parent": "joseph-selvani",
+  "role": "father",
+  "grade": "Probable",
+  "reason": "Told by Nora, and the 1987 notice names him as a son.",
+  "sources": [
+   "S001",
+   "S007"
+  ]
+ },
+ {
+  "child": "ray-selvani",
+  "parent": "rose-carbonesi",
+  "role": "mother",
+  "grade": "Probable",
+  "reason": "Told by Nora, and the 1987 notice names him as a son.",
+  "sources": [
+   "S001",
+   "S007"
+  ]
+ },
+ {
+  "child": "lucy-selvani",
+  "parent": "ray-selvani",
+  "role": "father",
+  "grade": "Probable",
+  "reason": "Told by Nora.",
+  "sources": [
+   "S001"
+  ]
+ },
+ {
+  "child": "lucy-selvani",
+  "parent": "dee-marlow",
+  "role": "mother",
+  "grade": "Probable",
+  "reason": "Told by Nora.",
+  "sources": [
+   "S001"
+  ]
+ },
+ {
+  "child": "ben-selvani",
+  "parent": "ray-selvani",
+  "role": "father",
+  "grade": "Probable",
+  "reason": "Told by Nora.",
+  "sources": [
+   "S001"
+  ]
+ },
+ {
+  "child": "ben-selvani",
+  "parent": "dee-marlow",
+  "role": "mother",
+  "grade": "Probable",
+  "reason": "Told by Nora.",
+  "sources": [
+   "S001"
+  ]
+ },
+ {
+  "child": "joseph-selvani",
+  "parent": "vito-selvani",
+  "role": "father",
+  "grade": "Probable",
+  "reason": "The baptism names Vito Selvani and Filomena Tarusci. The page was read, but there may have been two men called Vito Selvani in the town.",
+  "sources": [
+   "S003"
+  ]
+ },
+ {
+  "child": "joseph-selvani",
+  "parent": "filomena-tarusci",
+  "role": "mother",
+  "grade": "Probable",
+  "reason": "The baptism names Vito Selvani and Filomena Tarusci. The page was read, but there may have been two men called Vito Selvani in the town.",
+  "sources": [
+   "S003"
+  ]
+ },
+ {
+  "child": "anna-selvani",
+  "parent": "vito-selvani",
+  "role": "father",
+  "grade": "Probable",
+  "reason": "Named with Vito in the burial list. Only the index was seen.",
+  "sources": [
+   "S008"
+  ]
+ },
+ {
+  "child": "grace-holloran",
+  "parent": "martin-holloran",
+  "role": "father",
+  "grade": "Probable",
+  "reason": "Told by Grace. Her birth certificate has not been requested.",
+  "sources": [
+   "S001"
+  ]
+ },
+ {
+  "child": "grace-holloran",
+  "parent": "ellen-drayburn",
+  "role": "mother",
+  "grade": "Probable",
+  "reason": "Told by Grace. Her birth certificate has not been requested.",
+  "sources": [
+   "S001"
+  ]
+ }
+]

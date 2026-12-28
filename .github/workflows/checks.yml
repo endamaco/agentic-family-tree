@@ -1,0 +1,33 @@
+name: checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  no-family-in-public:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          for path in data media research proofs requests HANDOFF.md; do
+            if [ -e "$path" ]; then
+              echo "::error::This repository is public and holds a family's files ($path). Make it private now."
+              exit 1
+            fi
+          done
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.10" }
+      - uses: actions/setup-node@v7
+        with: { node-version: 22 }
+      - run: pip install pillow "mcp>=2" langchain-core
+      - run: python -m unittest discover -s tests
+      - run: node --test tests/*.test.js
+      - run: python tools/build.py
+      - run: |
+          npm install --no-save --ignore-scripts playwright
+          npx playwright install --with-deps chromium
+          node tools/screenshots.js /tmp/screens

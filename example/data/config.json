@@ -1,0 +1,29 @@
+{
+ "rootPerson": "nora-selvani",
+ "title": "The Selvani family (an invented example)",
+ "language": "en",
+ "updated": "2026-12-28",
+ "livingBirthDates": false,
+ "branches": [
+  {
+   "ahnentafel": 4,
+   "name": "Selvani",
+   "color": "sand"
+  },
+  {
+   "ahnentafel": 5,
+   "name": "Carbonesi",
+   "color": "blue"
+  },
+  {
+   "ahnentafel": 6,
+   "name": "Holloran",
+   "color": "sage"
+  },
+  {
+   "ahnentafel": 7,
+   "name": "Drayburn",
+   "color": "rose"
+  }
+ ]
+}

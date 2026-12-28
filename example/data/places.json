@@ -1,0 +1,17 @@
+[
+ {
+  "id": "borgoselva",
+  "name": "Borgoselva",
+  "region": "Southern Italy (invented village)",
+  "lat": 40.55,
+  "lon": 16.05,
+  "note": "You will not find it on a map."
+ },
+ {
+  "id": "millbrook-falls",
+  "name": "Millbrook Falls",
+  "region": "Pennsylvania (invented town)",
+  "lat": 40.85,
+  "lon": -75.6
+ }
+]

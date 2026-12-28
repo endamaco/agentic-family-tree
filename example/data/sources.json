@@ -1,0 +1,93 @@
+[
+ {
+  "id": "S001",
+  "type": "statement",
+  "title": "Told by Nora Selvani",
+  "sawImage": false,
+  "accessed": "2026-12-28",
+  "ownParents": true,
+  "note": "What the family knows, written down as she said it. At most Probable, except for her own parents."
+ },
+ {
+  "id": "S002",
+  "type": "civil record",
+  "title": "Birth certificate of Paul Selvani, 1948",
+  "sawImage": true,
+  "accessed": "2026-12-28",
+  "repository": "Millbrook Falls town clerk (invented)",
+  "reference": "book 31, no. 208",
+  "quote": "Father: Joseph Selvani. Mother: Rose Carbonesi."
+ },
+ {
+  "id": "S003",
+  "type": "parish record",
+  "title": "Baptism of Giuseppe Selvani, 1915",
+  "sawImage": true,
+  "accessed": "2026-12-28",
+  "repository": "St Brendan's, Millbrook Falls (invented)",
+  "reference": "baptisms 1909–1918, page 88",
+  "quote": "Josephus, filius Viti Selvani et Philomenae Tarusci"
+ },
+ {
+  "id": "S004",
+  "type": "court record",
+  "title": "Petition for naturalization of Vito Selvani, 1922",
+  "sawImage": true,
+  "accessed": "2026-12-28",
+  "repository": "Court of Millbrook County (invented)",
+  "reference": "petition 1184",
+  "quote": "I was born on the 9th day of November 1884 at Borgoselva, Italy"
+ },
+ {
+  "id": "S005",
+  "type": "civil record",
+  "title": "Birth act of Vito Selvani, 1884",
+  "sawImage": true,
+  "accessed": "2026-12-28",
+  "repository": "Municipal archive of Borgoselva (invented)",
+  "reference": "Births 1884, act no. 47",
+  "quote": "un bambino di sesso maschile … cui dà il nome di Vito"
+ },
+ {
+  "id": "S006",
+  "type": "index",
+  "title": "Decennial index of births, Borgoselva, 1846–1855",
+  "sawImage": false,
+  "accessed": "2026-12-28",
+  "repository": "Municipal archive of Borgoselva (invented)",
+  "note": "An index is not the record: it gives a name and a number, and here not the parents."
+ },
+ {
+  "id": "S007",
+  "type": "newspaper",
+  "title": "Death notice of Joseph Selvani, 1987",
+  "sawImage": true,
+  "accessed": "2026-12-28",
+  "repository": "The Millbrook Ledger (invented)",
+  "reference": "1 February 1987, page 6",
+  "quote": "son of the late Vito and Filomena"
+ },
+ {
+  "id": "S008",
+  "type": "index",
+  "title": "Parish index of marriages and burials, 1905–1965",
+  "sawImage": false,
+  "accessed": "2026-12-28",
+  "repository": "St Brendan's, Millbrook Falls (invented)"
+ },
+ {
+  "id": "S009",
+  "type": "book",
+  "title": "Notes on emigration from the hill villages",
+  "sawImage": false,
+  "accessed": "2026-12-28",
+  "note": "Invented for this example."
+ },
+ {
+  "id": "S010",
+  "type": "statement",
+  "title": "A story told by Ray Selvani",
+  "sawImage": false,
+  "accessed": "2026-12-28"
+ }
+]

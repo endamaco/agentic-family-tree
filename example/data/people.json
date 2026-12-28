@@ -1,0 +1,179 @@
+[
+ {
+  "id": "nora-selvani",
+  "given": "Nora",
+  "surname": "Selvani",
+  "sex": "F",
+  "living": true
+ },
+ {
+  "id": "tom-selvani",
+  "given": "Tom",
+  "surname": "Selvani",
+  "sex": "M",
+  "living": true
+ },
+ {
+  "id": "paul-selvani",
+  "given": "Paul",
+  "surname": "Selvani",
+  "sex": "M",
+  "living": false,
+  "birth": {
+   "date": "1948-05-14",
+   "place": "millbrook-falls"
+  },
+  "death": {
+   "date": "2015-10-02",
+   "place": "millbrook-falls"
+  },
+  "story": "Paul was born in Millbrook Falls and ran the hardware shop on Canal Street. He told Nora that his grandfather Vito “came from a village with a wood above it”. That sentence is where the search for Borgoselva began."
+ },
+ {
+  "id": "grace-holloran",
+  "given": "Grace",
+  "surname": "Holloran",
+  "sex": "F",
+  "living": true
+ },
+ {
+  "id": "ray-selvani",
+  "given": "Ray",
+  "surname": "Selvani",
+  "sex": "M",
+  "living": true
+ },
+ {
+  "id": "dee-marlow",
+  "given": "Dee",
+  "surname": "Marlow",
+  "sex": "F",
+  "living": true
+ },
+ {
+  "id": "lucy-selvani",
+  "given": "Lucy",
+  "surname": "Selvani",
+  "sex": "F",
+  "living": true
+ },
+ {
+  "id": "ben-selvani",
+  "given": "Ben",
+  "surname": "Selvani",
+  "sex": "M",
+  "living": true
+ },
+ {
+  "id": "joseph-selvani",
+  "given": "Joseph",
+  "surname": "Selvani",
+  "sex": "M",
+  "living": false,
+  "birth": {
+   "date": "1915-03-22",
+   "place": "millbrook-falls"
+  },
+  "death": {
+   "date": "1987-01-30",
+   "place": "millbrook-falls"
+  },
+  "aka": [
+   "Giuseppe"
+  ],
+  "story": "Joseph was the first Selvani born in America. The parish book calls him Giuseppe, the town register Joseph: the same day, the same parents."
+ },
+ {
+  "id": "rose-carbonesi",
+  "given": "Rose",
+  "surname": "Carbonesi",
+  "sex": "F",
+  "living": false,
+  "birth": {
+   "date": "1919"
+  },
+  "death": {
+   "date": "2001-06-11",
+   "place": "millbrook-falls"
+  },
+  "nickname": "Rosie"
+ },
+ {
+  "id": "martin-holloran",
+  "given": "Martin",
+  "surname": "Holloran",
+  "sex": "M",
+  "living": false,
+  "birth": {
+   "date": "1921",
+   "about": true
+  },
+  "death": {
+   "date": "1990-12-05",
+   "place": "millbrook-falls"
+  }
+ },
+ {
+  "id": "ellen-drayburn",
+  "given": "Ellen",
+  "surname": "Drayburn",
+  "sex": "F",
+  "living": false,
+  "birth": {
+   "date": "1924"
+  },
+  "death": {
+   "date": "2011-02-17",
+   "place": "millbrook-falls"
+  }
+ },
+ {
+  "id": "vito-selvani",
+  "given": "Vito",
+  "surname": "Selvani",
+  "sex": "M",
+  "living": false,
+  "birth": {
+   "date": "1884-11-09",
+   "place": "borgoselva"
+  },
+  "death": {
+   "date": "1951-04-08",
+   "place": "millbrook-falls"
+  },
+  "aka": [
+   "Vito Salvani"
+  ],
+  "story": "Vito left Borgoselva at twenty-two and worked in the slate yard at Millbrook Falls. When he became a citizen in 1922 he gave the exact day and village of his birth. The birth act in Borgoselva gives the same day, and names his parents.",
+  "notes": "The clerk of 1922 wrote Salvani. His signature on the same page reads Selvani."
+ },
+ {
+  "id": "filomena-tarusci",
+  "given": "Filomena",
+  "surname": "Tarusci",
+  "sex": "F",
+  "living": false,
+  "birth": {
+   "date": "1889",
+   "about": true
+  },
+  "death": {
+   "date": "1963-08-19",
+   "place": "millbrook-falls"
+  }
+ },
+ {
+  "id": "anna-selvani",
+  "given": "Anna",
+  "surname": "Selvani",
+  "sex": "F",
+  "living": false,
+  "birth": {
+   "date": "1912"
+  },
+  "death": {
+   "date": "1913",
+   "place": "millbrook-falls"
+  }
+ }
+]

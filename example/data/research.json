@@ -1,0 +1,78 @@
+{
+ "rounds": [
+  {
+   "n": 1,
+   "date": "2026-12-28",
+   "summary": "From Vito's petition to his birth act.",
+   "checked": [
+    {
+     "where": "Births of Borgoselva, 1884, acts 1 to 61",
+     "found": "act no. 47"
+    },
+    {
+     "where": "Passenger lists, spring of 1907",
+     "found": "nothing: both spellings tried, Selvani and Salvani"
+    }
+   ],
+   "records": [],
+   "openSlots": [
+    {
+     "number": 10,
+     "record": "Rose's birth certificate, 1919: it names both parents."
+    },
+    {
+     "number": 11,
+     "record": "Rose's birth certificate, 1919: it names both parents."
+    },
+    {
+     "number": 13,
+     "record": "Martin's birth certificate, about 1921."
+    },
+    {
+     "number": 14,
+     "record": "Ellen's birth certificate, 1924."
+    },
+    {
+     "number": 15,
+     "record": "Ellen's birth certificate, 1924."
+    },
+    {
+     "number": 18,
+     "record": "Filomena's birth act, about 1889. First find her village: her death certificate of 1963 may name it."
+    },
+    {
+     "number": 19,
+     "record": "Filomena's birth act, about 1889. First find her village: her death certificate of 1963 may name it."
+    },
+    {
+     "number": 24,
+     "record": "First Martin's birth certificate, then Edward's."
+    },
+    {
+     "number": 25,
+     "record": "First Martin's birth certificate, then Edward's."
+    },
+    {
+     "number": 33,
+     "record": "Nicola's birth act, about 1850."
+    },
+    {
+     "number": 34,
+     "record": "Maria Rosa's marriage act, before 1884: it names the parents of both."
+    },
+    {
+     "number": 35,
+     "record": "Maria Rosa's marriage act, before 1884: it names the parents of both."
+    },
+    {
+     "number": 64,
+     "record": "First Nicola's birth act, about 1850."
+    },
+    {
+     "number": 65,
+     "record": "First Nicola's birth act, about 1850."
+    }
+   ]
+  }
+ ]
+}

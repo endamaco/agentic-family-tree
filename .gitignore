@@ -1,0 +1,12 @@
+# Rebuilt by tools/build.py
+site/data.js
+site/own-map.js
+site/media/
+dist/
+
+__pycache__/
+node_modules/
+*.egg-info/
+build/
+.venv/
+.DS_Store

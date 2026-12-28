@@ -1,0 +1,24 @@
+# What tools/update.py keeps up to date: the program and its instructions.
+# Never listed: data/ and media/, which are yours.
+# If you want a file here to stay as you made it, write its path in engine-keep.txt.
+.agents/skills/
+.claude/skills/
+.githooks/
+.github/workflows/checks.yml
+AGENTS.md
+CLAUDE.md
+CREDITS.md
+LICENSE
+docs/
+engine.txt
+example/
+examples/
+provato/
+pyproject.toml
+site/fonts/
+site/geo/
+site/index.html
+site/js/
+site/styles.css
+tests/
+tools/

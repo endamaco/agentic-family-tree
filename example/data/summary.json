@@ -1,0 +1,48 @@
+{
+ "title": "From the wood above the village",
+ "sections": [
+  {
+   "id": "about",
+   "title": "Before you read",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Nobody in this archive ever lived. The people, the two towns and the documents are invented, so that you can see how the site works before you put your own family in it."
+    }
+   ]
+  },
+  {
+   "id": "paper",
+   "title": "The paper that named the village",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Nora knew that her great-grandfather Vito was Italian, and no more.[^S001] In 1922 he stood before a court to become a citizen, and gave the day and the place: 9 November 1884, at Borgoselva.[^S004]"
+    },
+    {
+     "type": "figure",
+     "artifact": "A-PETITION-1922",
+     "caption": "The clerk wrote Salvani. The signature says Selvani."
+    },
+    {
+     "type": "p",
+     "text": "The civil register of the village has a Vito Selvani born on that very day, son of a woodcutter.[^S005] It is a strong lead, and still a lead: no paper yet joins the man in America to the child in the register."
+    }
+   ]
+  },
+  {
+   "id": "america",
+   "title": "Millbrook Falls",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Vito and Filomena's son was Giuseppe to the priest [^S003] and Joseph to everybody else. The certificate of his son Paul, Nora's father, names him in full.[^S002]"
+    },
+    {
+     "type": "quote",
+     "text": "Son of the late Vito and Filomena.[^S007]"
+    }
+   ]
+  }
+ ]
+}

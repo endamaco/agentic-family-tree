@@ -1,0 +1,118 @@
+[
+ {
+  "id": "L001",
+  "grade": "Possible",
+  "claim": "Vito's father was Nicola Selvani, a woodcutter, about thirty-four in 1884.",
+  "caution": "The act proves that the Vito born that day was Nicola's son. That our Vito is that child rests on the date he gave in 1922; the surname there is written Salvani.",
+  "toSettle": "The marriage act of Vito and Filomena, or his conscription record: each would name his parents beside his birth date.",
+  "sources": [
+   "S005",
+   "S004"
+  ],
+  "people": [
+   "vito-selvani"
+  ],
+  "candidate": {
+   "id": "c-nicola",
+   "child": "vito-selvani",
+   "role": "father",
+   "name": "Nicola Selvani",
+   "years": "born about 1850"
+  }
+ },
+ {
+  "id": "L002",
+  "grade": "Possible",
+  "claim": "Vito's mother was Maria Rosa Lattanzi.",
+  "caution": "The same act, with the same doubt.",
+  "toSettle": "The marriage act of Vito and Filomena, or his conscription record: each would name his parents beside his birth date.",
+  "sources": [
+   "S005"
+  ],
+  "people": [
+   "vito-selvani"
+  ],
+  "candidate": {
+   "id": "c-maria-rosa",
+   "child": "vito-selvani",
+   "role": "mother",
+   "name": "Maria Rosa Lattanzi"
+  }
+ },
+ {
+  "id": "L003",
+  "grade": "Possible",
+  "claim": "Nicola's father was Domenico Selvani.",
+  "caution": "From the index only. There are two Nicola Selvani in it, two years apart.",
+  "toSettle": "Nicola's birth act, about 1850: read the parents and the street.",
+  "sources": [
+   "S006"
+  ],
+  "people": [],
+  "candidate": {
+   "id": "c-domenico",
+   "child": "c-nicola",
+   "role": "father",
+   "name": "Domenico Selvani"
+  },
+  "siblings": {
+   "of": "c-nicola",
+   "people": [
+    {
+     "name": "Rocco Selvani",
+     "years": "born in 1853",
+     "text": "Perhaps a brother: the same father's name in the index.",
+     "sources": [
+      "S006"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "L004",
+  "grade": "Unresolved",
+  "claim": "The Taruscis came from Borgoselva too.",
+  "caution": "Only because a Rocco Tarusci was godfather in 1915.",
+  "toSettle": "The birth act of Filomena, about 1889, in the index of Borgoselva or of the villages around it.",
+  "sources": [
+   "S003"
+  ],
+  "people": [
+   "filomena-tarusci"
+  ]
+ },
+ {
+  "id": "L005",
+  "grade": "Disproven",
+  "claim": "The Selvanis were counts who lost their land at cards.",
+  "caution": "A story told at weddings. The act of 1884 calls Vito's father a woodcutter.",
+  "toSettle": "Nothing more to look for: kept so that nobody starts again.",
+  "sources": [
+   "S010",
+   "S005"
+  ],
+  "people": [
+   "vito-selvani"
+  ]
+ },
+ {
+  "id": "L006",
+  "grade": "Possible",
+  "claim": "Martin Holloran's father was Edward Holloran.",
+  "caution": "A name remembered by Grace, never seen written.",
+  "toSettle": "Martin's birth certificate, about 1921.",
+  "sources": [
+   "S001"
+  ],
+  "people": [
+   "martin-holloran"
+  ],
+  "candidate": {
+   "id": "c-edward",
+   "child": "martin-holloran",
+   "role": "father",
+   "name": "Edward Holloran"
+  }
+ }
+]

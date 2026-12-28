@@ -1,0 +1,40 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "provato"
+description = "A family archive where every fact names its source, for people and for AI agents"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "site/fonts/*.txt"]
+keywords = ["genealogy", "family tree", "ai agents", "mcp", "langchain", "italy"]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+mcp = ["mcp>=2"]
+images = ["pillow"]
+
+[project.urls]
+Homepage = "https://github.com/endamaco/provato"
+
+[project.scripts]
+provato = "provato.__main__:main"
+
+[tool.hatch.version]
+path = "provato/__init__.py"
+
+# Only the program is packed, file by file, so that a build made inside a family's copy never carries the family.
+[tool.hatch.build.targets.sdist]
+only-include = ["provato", "site/index.html", "site/styles.css", "site/fonts", "site/geo", "site/js", "README.md", "LICENSE"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["provato"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"site/index.html" = "provato/_site/index.html"
+"site/styles.css" = "provato/_site/styles.css"
+"site/fonts" = "provato/_site/fonts"
+"site/geo" = "provato/_site/geo"
+"site/js" = "provato/_site/js"
