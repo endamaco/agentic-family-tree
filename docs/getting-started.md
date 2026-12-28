@@ -57,7 +57,7 @@ You sign in to websites and you send the letters. The agent prepares them. For I
 
 If you have rules of your own, put them in a file called `OWNER.md`. The agent follows them before the general ones.
 
-Save often: “commit and push” is enough.
+Ask the agent to commit and push after every discovery. The history becomes the diary of your research: see [working in Git](working-in-git.md).
 
 ## 5. Get the improvements
 

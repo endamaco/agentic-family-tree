@@ -16,6 +16,6 @@ description: Start a family archive from nothing, or add what a relative remembe
 5. Ask what papers are in the house: certificates, photos with writing on the back, military papers, letters, gravestones. One photo of a document is worth more than ten searches.
 6. If names were dictated or typed from memory, treat the spelling as a guess until a record shows it.
 7. Run `python3 tools/build.py`, open `dist/family-archive.html`, and show them.
-8. Write `HANDOFF.md`: each line of the family, where it stops, and the next record to look for.
+8. Fill in `HANDOFF.md`, which `tools/new.py` created empty: each line of the family, where it stops, and the next record to look for. Then make the first commit: it opens the diary of the research (`docs/working-in-git.md`).
 
 Then use `research-round` on the line with the best next record. It is often not the one the owner is most curious about: say why.

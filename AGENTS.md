@@ -66,5 +66,16 @@ node tools/screenshots.js /tmp/screens       # needs Playwright; then look at th
 
 When a fact changes, look for the old one everywhere: `summary.json`, `proofs/`, letters, notes.
 
+## Keep the diary
+The archive keeps the research, not only its result. `docs/working-in-git.md` explains how, and `example/` shows it filled in.
+
+- `research/findings/`: a page for each piece of research, also when it found nothing. Do not rewrite an old page: the new one says what it corrects.
+- `proofs/`: a page for each link that becomes Proven.
+- `requests/LOG.md`: each question sent to an office, and its answer.
+- `TODO.md`: only what the owner must do, with exact links.
+- **Commits:** one for each thing learned, with everything that belongs to it. The first line says what was learned, in the archive's language. A blank result is committed too. A mistake is corrected in a new commit: never rewrite the history.
+
+If the archive already has these pages under other names, use those.
+
 ## End of a round
-Tell the owner, in this order: what is new, what is proven and what is only a lead, what blocked you, what comes next. Then update `HANDOFF.md`. When a link becomes Proven, write a short page in `proofs/`: the claim, the records, the words read, what could still be wrong.
+Tell the owner, in this order: what is new, what is proven and what is only a lead, what blocked you, what comes next. Then update `HANDOFF.md` and `TODO.md`, and commit. When a link becomes Proven, write a short page in `proofs/`: the claim, the records, the words read, what could still be wrong.

@@ -37,6 +37,15 @@ class Instructions(unittest.TestCase):
             for name in re.findall(r"(?:docs|tools|tests)/[\w-]+\.(?:md|py|js)", page.read_text(encoding="utf-8")):
                 self.assertTrue((ROOT / name).is_file(), f"{page.name}: {name}")
 
+    def test_the_example_diary_agrees_with_its_data(self):
+        import json
+        known = {x["id"] for part in ("sources", "leads") for x in json.loads((ROOT / "example/data" / f"{part}.json").read_text(encoding="utf-8"))}
+        for page in (ROOT / "example").rglob("*.md"):
+            text = page.read_text(encoding="utf-8")
+            self.assertEqual(set(), set(re.findall(r"\b[SL]\d{3}\b", text)) - known, page.name)
+            for link in re.findall(r"\]\(([^)#:]+\.md)\)", text):
+                self.assertTrue((page.parent / link).is_file(), f"{page.name}: {link}")
+
 
 if __name__ == "__main__":
     unittest.main()

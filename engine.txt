@@ -20,5 +20,6 @@ site/geo/
 site/index.html
 site/js/
 site/styles.css
+templates/
 tests/
 tools/

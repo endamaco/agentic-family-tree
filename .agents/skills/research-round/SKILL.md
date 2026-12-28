@@ -33,4 +33,6 @@ One patch for `tools/merge.py` with sources, people, links or leads, events and 
 
 `number` is the place in the tree: the owner is 1, the father of n is 2n, the mother is 2n+1. The last round lists **every** empty parent of a known person, each with its best next record.
 
-Finish as `AGENTS.md` says: build, report, update `HANDOFF.md`.
+Write the page in `research/findings/`: question, checks, result, what it changes, next. Model: `example/research/findings/01-vito-from-petition-to-act.md`.
+
+Finish as `AGENTS.md` says: build, update `HANDOFF.md` and `TODO.md`, commit with a line that says what was learned, report.

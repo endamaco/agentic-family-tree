@@ -29,6 +29,8 @@ A birth act can be perfectly clear on the first and prove nothing on the second.
 ## Write the reason
 The reason says what the record states and what still could be wrong, in one or two sentences. “Matches” is not a reason.
 
+A Proven link also gets a page in `proofs/`. Model: `example/proofs/001-paul-son-of-joseph.md`.
+
 A lead needs three things: `claim`, `caution` (why it may be wrong) and `toSettle` (the one record that would decide).
 
 When two records disagree, keep both sources, say which one you trust and why. The one written closer to the event, by someone who was there, usually wins.

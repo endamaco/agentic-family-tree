@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Start your own archive: an empty data/ folder with you in it.
+"""Start your own archive: data/ with you in it, and the pages that keep track of the research.
 
     python3 tools/new.py --given Nora --surname Selvani --title "The Selvani family" --language en
 
@@ -60,6 +60,18 @@ def create(root, parts):
     return Archive.open(root)
 
 
+def create_journal(root, language, today, templates=ROOT / "templates"):
+    """The handoff, the to-do list and the folders for findings, proofs and letters. A page already there stays."""
+    made = []
+    for page in sorted((templates / language).rglob("*.md")):
+        target = root / page.relative_to(templates / language)
+        if not target.exists():
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_text(page.read_text(encoding="utf-8").replace("{today}", today), encoding="utf-8")
+            made.append(target)
+    return made
+
+
 def switch_on_guard(root):
     """Git runs .githooks/pre-push before each push, unless this copy already has hooks of its own."""
     def git(*args):
@@ -76,13 +88,16 @@ if __name__ == "__main__":
     ask.add_argument("--title", required=True)
     ask.add_argument("--language", choices=LANGUAGES, default="en")
     a = ask.parse_args()
+    today = datetime.date.today().isoformat()
     try:
-        archive = create(ROOT, empty_archive(a.given, a.surname, a.title, a.language, datetime.date.today().isoformat()))
+        archive = create(ROOT, empty_archive(a.given, a.surname, a.title, a.language, today))
     except FileExistsError as problem:
         sys.exit(str(problem))
     if problems := archive.problems():
         sys.exit("\n".join(problems))
-    print("Your archive is in data/. Next: python3 tools/build.py")
+    create_journal(ROOT, a.language, today)
+    print("Your archive is in data/. HANDOFF.md, TODO.md, research/, proofs/ and requests/ keep track of the work.\n"
+          "Next: python3 tools/build.py")
     if switch_on_guard(ROOT):
         print("From now on Git refuses to push it to a public repository.")
     else:

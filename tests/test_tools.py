@@ -46,6 +46,16 @@ class Starting(Folder):
             self.assertEqual([], a.problems())
             self.assertEqual("zoe-dalba", a.config["rootPerson"])
 
+    def test_the_diary_starts_with_the_archive_and_never_replaces_a_page(self):
+        (self.tmp / "TODO.md").write_text("mine")
+        for language in new.WORDS:
+            made = new.create_journal(self.tmp / language, language, "2026-01-31")
+            self.assertEqual({"HANDOFF.md", "TODO.md", "requests/LOG.md", "proofs/README.md", "research/findings/README.md"},
+                             {p.relative_to(self.tmp / language).as_posix() for p in made})
+            self.assertIn("2026-01-31", (self.tmp / language / "HANDOFF.md").read_text(encoding="utf-8"))
+        new.create_journal(self.tmp, "en", "2026-01-31")
+        self.assertEqual("mine", (self.tmp / "TODO.md").read_text())
+
     def test_it_never_writes_over_an_archive(self):
         (self.tmp / "data").mkdir()
         (self.tmp / "data" / "people.json").write_text("mine")

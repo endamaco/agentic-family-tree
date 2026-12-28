@@ -14,6 +14,7 @@ Gli agenti di IA sono veloci nella storia di famiglia, e altrettanto veloci a in
 
 - **Un sito privato in un solo file.** Albero, documenti, cronologia, mappa, racconto e domande aperte. Funziona senza internet, anche sul telefono, in italiano e in inglese.
 - **I gradi.** Provato, Probabile, Possibile, Irrisolto, Smentito, ognuno con il suo perché. Di ogni antenato si vede l'anello più debole che lo lega a voi.
+- **Il diario, non solo il risultato.** Che cosa si è cercato, che cosa non c'era, le lettere e le risposte, le idee sbagliate: resta tutto, in file semplici e in Git. [Come funziona](docs/working-in-git.md) (in inglese), con le [pagine della famiglia inventata](example/HANDOFF.md) come modello.
 - **Istruzioni e sette skill** che Claude Code, Codex e Antigravity leggono allo stesso modo.
 - **Una [guida alla ricerca in Italia](docs/ricerca-in-italia.md):** siti, archivi, anni coperti, come cercare, che cosa dice la legge, e una lettera pronta.
 - **Una libreria Python,** un server MCP e un esempio per LangChain. I viventi restano fuori, se non dite altrimenti.

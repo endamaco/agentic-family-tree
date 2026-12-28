@@ -14,6 +14,7 @@ AI agents are quick at family history, and just as quick at making it up. This p
 
 - **A private website in one file.** Tree (fan, column, brothers and cousins), documents, timeline, map, story and open questions. It works offline, on a phone too, in English and Italian.
 - **Grades.** Proven, Probable, Possible, Unresolved, Disproven, each with its reason. For any ancestor you see the weakest link between them and you.
+- **The diary, not only the result.** What was searched, what was not there, letters and answers, ideas that turned out wrong: it all stays, in plain files and in Git. [How it works](docs/working-in-git.md), with the [invented family's pages](example/HANDOFF.md) as a model.
 - **Instructions and seven skills** that Claude Code, Codex and Antigravity all read: starting, researching, reading old handwriting, grading evidence, writing to archives, Italian sources, publishing safely.
 - **A [guide to finding your family in Italy](docs/italian-research.md):** which sites and archives, which years, how to search, what the law says about copies, and a letter in Italian ready to send.
 - **A Python library,** an MCP server and a LangChain example. Living people are left out unless you say otherwise.
