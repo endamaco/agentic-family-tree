@@ -6,8 +6,8 @@ def server(archive, include_living=False, allow_writing=False):
     try:
         from mcp.server import MCPServer
     except ImportError:
-        raise ImportError('the MCP server needs one more package: pip install "provato[mcp]"') from None
-    app = MCPServer("provato", instructions=(
+        raise ImportError('the MCP server needs one more package: pip install "agentic-family-tree[mcp]"') from None
+    app = MCPServer("agentic-family-tree", instructions=(
         "A family archive. Every fact names its source and has a grade: Proven, Probable, Possible, Unresolved or "
         "Disproven. Repeat the grade when you repeat a fact, and never present a lead as proven."))
     for function in tools(archive, include_living, allow_writing):

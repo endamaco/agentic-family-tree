@@ -1,13 +1,13 @@
 # The library
 
-`provato` reads and extends an archive from Python. It has no dependencies.
+`agentic-family-tree` reads and extends an archive from Python. It has no dependencies.
 
 ```
-pip install "git+https://github.com/endamaco/provato"
+pip install "git+https://github.com/endamaco/agentic-family-tree"
 ```
 
 ```python
-from provato import Archive
+from agentic_family_tree import Archive
 
 archive = Archive.open("my-family")        # the folder that holds data/
 archive.search("vito 1884")                # words in any order, accents ignored
@@ -20,15 +20,15 @@ archive.without_living()                   # a copy that is safe to hand to an o
 archive.build("tree.html")                 # the site as one file
 ```
 
-The same from the command line: `provato --help`.
+The same from the command line: `agentic-family-tree --help`.
 
 ## In an agent framework
 
-`provato.agent_tools.tools` returns plain functions with type hints and descriptions. **By default living people are left out and nothing can be written.**
+`agentic_family_tree.agent_tools.tools` returns plain functions with type hints and descriptions. **By default living people are left out and nothing can be written.**
 
 ```python
-from provato import Archive
-from provato.agent_tools import tools
+from agentic_family_tree import Archive
+from agentic_family_tree.agent_tools import tools
 
 functions = tools(Archive.open("my-family"))
 ```
@@ -41,11 +41,11 @@ functions = tools(Archive.open("my-family"))
 ## Over MCP
 
 ```
-pip install "provato[mcp] @ git+https://github.com/endamaco/provato"
-provato mcp /path/to/my-family
+pip install "agentic-family-tree[mcp] @ git+https://github.com/endamaco/agentic-family-tree"
+agentic-family-tree mcp /path/to/my-family
 ```
 
-For Claude Code: `claude mcp add family -- provato mcp /path/to/my-family`. Add `--living` or `--write` only if you want them.
+For Claude Code: `claude mcp add family -- agentic-family-tree mcp /path/to/my-family`. Add `--living` or `--write` only if you want them.
 
 ## What `without_living` does
 

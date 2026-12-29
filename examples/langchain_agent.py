@@ -1,6 +1,6 @@
 """Ask questions to a family archive with LangChain.
 
-    pip install "git+https://github.com/endamaco/provato" langchain langchain-anthropic
+    pip install "git+https://github.com/endamaco/agentic-family-tree" langchain langchain-anthropic
     export ANTHROPIC_API_KEY=...
     python examples/langchain_agent.py example "Who was Vito's father, and how sure are we?"
 
@@ -11,8 +11,8 @@ import sys
 from langchain.agents import create_agent
 from langchain_core.tools import tool
 
-from provato import Archive
-from provato.agent_tools import tools
+from agentic_family_tree import Archive
+from agentic_family_tree.agent_tools import tools
 
 MODEL = "anthropic:claude-sonnet-5-6"
 RULES = ("You answer questions about a family archive, only from what the tools return. Give the grade and the source of "

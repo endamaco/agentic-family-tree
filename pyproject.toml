@@ -3,7 +3,7 @@ requires = ["hatchling>=1.27"]
 build-backend = "hatchling.build"
 
 [project]
-name = "provato"
+name = "agentic-family-tree"
 description = "A family archive where every fact names its source, for people and for AI agents"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -17,24 +17,24 @@ mcp = ["mcp>=2"]
 images = ["pillow"]
 
 [project.urls]
-Homepage = "https://github.com/endamaco/provato"
+Homepage = "https://github.com/endamaco/agentic-family-tree"
 
 [project.scripts]
-provato = "provato.__main__:main"
+agentic-family-tree = "agentic_family_tree.__main__:main"
 
 [tool.hatch.version]
-path = "provato/__init__.py"
+path = "agentic_family_tree/__init__.py"
 
 # Only the program is packed, file by file, so that a build made inside a family's copy never carries the family.
 [tool.hatch.build.targets.sdist]
-only-include = ["provato", "site/index.html", "site/styles.css", "site/fonts", "site/geo", "site/js", "README.md", "LICENSE"]
+only-include = ["agentic_family_tree", "site/index.html", "site/styles.css", "site/fonts", "site/geo", "site/js", "README.md", "LICENSE"]
 
 [tool.hatch.build.targets.wheel]
-packages = ["provato"]
+packages = ["agentic_family_tree"]
 
 [tool.hatch.build.targets.wheel.force-include]
-"site/index.html" = "provato/_site/index.html"
-"site/styles.css" = "provato/_site/styles.css"
-"site/fonts" = "provato/_site/fonts"
-"site/geo" = "provato/_site/geo"
-"site/js" = "provato/_site/js"
+"site/index.html" = "agentic_family_tree/_site/index.html"
+"site/styles.css" = "agentic_family_tree/_site/styles.css"
+"site/fonts" = "agentic_family_tree/_site/fonts"
+"site/geo" = "agentic_family_tree/_site/geo"
+"site/js" = "agentic_family_tree/_site/js"

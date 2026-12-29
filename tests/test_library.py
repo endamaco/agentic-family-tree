@@ -10,8 +10,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from provato import Archive, RuleBroken  # noqa: E402
-from provato.agent_tools import tools  # noqa: E402
+from agentic_family_tree import Archive, RuleBroken  # noqa: E402
+from agentic_family_tree.agent_tools import tools  # noqa: E402
 
 EXAMPLE = ROOT / "example"
 
@@ -147,7 +147,7 @@ class Frameworks(unittest.TestCase):
         from mcp.client.stdio import stdio_client
 
         async def talk():
-            start = StdioServerParameters(command=sys.executable, args=["-m", "provato", "mcp", str(EXAMPLE)], cwd=str(ROOT))
+            start = StdioServerParameters(command=sys.executable, args=["-m", "agentic_family_tree", "mcp", str(EXAMPLE)], cwd=str(ROOT))
             async with stdio_client(start) as (r, w), ClientSession(r, w) as session:
                 await session.initialize()
                 names = {t.name for t in (await session.list_tools()).tools}

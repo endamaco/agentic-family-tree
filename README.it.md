@@ -1,4 +1,4 @@
-# Provato
+# Agentic Family Tree
 
 Un archivio di famiglia da costruire con un agente di IA, dove ogni fatto dice da dove viene e ogni ipotesi è disegnata come ipotesi.
 
@@ -22,8 +22,8 @@ Gli agenti di IA sono veloci nella storia di famiglia, e altrettanto veloci a in
 ## Provarlo
 
 ```
-git clone https://github.com/endamaco/provato.git
-cd provato
+git clone https://github.com/endamaco/agentic-family-tree.git
+cd agentic-family-tree
 python3 tools/build.py
 ```
 
@@ -37,7 +37,7 @@ La vostra famiglia ha bisogno di una copia **privata**. Non usate «Fork»: il f
 2. Sul vostro computer:
 
 ```
-git clone https://github.com/endamaco/provato.git la-mia-famiglia
+git clone https://github.com/endamaco/agentic-family-tree.git la-mia-famiglia
 cd la-mia-famiglia
 git remote rename origin public
 git remote set-url --push public never-push-here

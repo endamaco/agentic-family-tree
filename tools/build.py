@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from provato.build import RuleBroken, build  # noqa: E402
+from agentic_family_tree.build import RuleBroken, build  # noqa: E402
 
 if __name__ == "__main__":
     try:

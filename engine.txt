@@ -13,7 +13,7 @@ docs/
 engine.txt
 example/
 examples/
-provato/
+agentic_family_tree/
 pyproject.toml
 site/fonts/
 site/geo/

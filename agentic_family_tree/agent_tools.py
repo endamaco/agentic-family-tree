@@ -1,7 +1,7 @@
 """The archive as plain functions, which any agent framework can call.
 
-    from provato import Archive
-    from provato.agent_tools import tools
+    from agentic_family_tree import Archive
+    from agentic_family_tree.agent_tools import tools
     functions = tools(Archive.open("my-archive"))
 
 Each has type hints and a docstring, which is what LangChain, the OpenAI Agents SDK, LlamaIndex, Pydantic AI

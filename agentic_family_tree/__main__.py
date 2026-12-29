@@ -1,13 +1,14 @@
-"""provato on the command line.
+"""agentic-family-tree on the command line. Without installing: python3 -m agentic_family_tree
 
-    provato check [folder]                    the rules the archive breaks, if any
-    provato search "words" [folder]           people, places, events, documents, leads, sources
-    provato questions [folder]                what is still open, and the record that would answer it
-    provato weakest <person id> [folder]      the least certain step on the way to an ancestor
-    provato build <file.html> [folder]        the site as one file
-    provato build <file.html> [folder] --public-from=<person id>
-                                              the same without anyone living, starting from a dead ancestor
-    provato mcp [folder] [--living] [--write] serve the archive to an agent over MCP (needs provato[mcp])
+    agentic-family-tree check [folder]                  the rules the archive breaks, if any
+    agentic-family-tree search "words" [folder]         people, places, events, documents, leads, sources
+    agentic-family-tree questions [folder]              what is still open, and the record that would answer it
+    agentic-family-tree weakest <person id> [folder]    the least certain step on the way to an ancestor
+    agentic-family-tree build <file.html> [folder]      the site as one file
+        --public-from=<person id>                       without anyone living, starting from a dead ancestor
+    agentic-family-tree mcp [folder]                    serve the archive to an agent over MCP
+        --living, --write                               show the living, allow changes
+                                                        (needs: pip install "agentic-family-tree[mcp]")
 """
 import json
 import sys

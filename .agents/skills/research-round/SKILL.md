@@ -7,7 +7,7 @@ description: Do one round of family history research, from a question to a grade
 
 ## Before you search
 1. Read `HANDOFF.md` and the `checked` lists in `data/research.json`. Do not repeat a search unless the source has changed.
-2. Pick **one question**: “Who were the parents of X?”. `python3 -m provato questions` lists the open ones, and `python3 -m provato weakest <id>` shows the least certain step on the way to an ancestor. A weak step near the owner comes before a new one far away, because everything above it rests on it.
+2. Pick **one question**: “Who were the parents of X?”. `python3 -m agentic_family_tree questions` lists the open ones, and `python3 -m agentic_family_tree weakest <id>` shows the least certain step on the way to an ancestor. A weak step near the owner comes before a new one far away, because everything above it rests on it.
 3. Name the record that would answer it, who keeps it, and whether you may open it yourself. For Italy, use `italian-sources`.
 
 ## While you search

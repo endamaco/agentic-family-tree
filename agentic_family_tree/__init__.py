@@ -1,6 +1,6 @@
-"""Provato: a family archive where every fact names its source.
+"""Agentic Family Tree: a family archive where every fact names its source.
 
-    from provato import Archive
+    from agentic_family_tree import Archive
     archive = Archive.open("my-archive")
     archive.search("Vito")
 """

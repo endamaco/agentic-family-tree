@@ -4,7 +4,7 @@ Thank you. The most useful things are:
 
 - **Guides to other places.** `docs/italian-research.md` shows the shape: what exists, who keeps it, how to search it, what misleads. Say what you checked and when.
 - **Corrections** to the Italian guide, above all for the south and the islands.
-- **Languages.** Copy `site/js/lang/en.js`, translate it, add the code to `LANGUAGES` in `provato/build.py` and the file to `site/index.html`. The date words in `provato/build.py` need your language too.
+- **Languages.** Copy `site/js/lang/en.js`, translate it, add the code to `LANGUAGES` in `agentic_family_tree/build.py` and the file to `site/index.html`. The date words in `agentic_family_tree/build.py` need your language too.
 - **Bugs,** with the smallest archive that shows them.
 
 ## Never send real family data

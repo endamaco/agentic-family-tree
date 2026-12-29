@@ -16,7 +16,7 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-PUBLIC = "https://github.com/endamaco/provato.git"
+PUBLIC = "https://github.com/endamaco/agentic-family-tree.git"
 MARK = ".engine-version"
 YOURS = ("data/", "media/")
 

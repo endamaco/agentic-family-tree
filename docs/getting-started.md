@@ -10,7 +10,7 @@ Your family's archive must live in a **private** repository. **Do not press “F
 2. Then, on your computer:
 
 ```
-git clone https://github.com/endamaco/provato.git my-family
+git clone https://github.com/endamaco/agentic-family-tree.git my-family
 cd my-family
 git remote rename origin public
 git remote set-url --push public never-push-here

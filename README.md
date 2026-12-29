@@ -1,6 +1,6 @@
-# Provato
+# Agentic Family Tree
 
-*Provato* is Italian for “proven”. It is a family archive that you build with an AI agent, where every fact names its source and every guess is drawn as a guess.
+A family archive that you build with an AI agent, where every fact names its source and every guess is drawn as a guess.
 
 **[In italiano](README.it.md)** · [Getting started](docs/getting-started.md) · [Guide to Italian research](docs/italian-research.md) · [Library](docs/library.md)
 
@@ -24,8 +24,8 @@ AI agents are quick at family history, and just as quick at making it up. This p
 ## Try it
 
 ```
-git clone https://github.com/endamaco/provato.git
-cd provato
+git clone https://github.com/endamaco/agentic-family-tree.git
+cd agentic-family-tree
 python3 tools/build.py
 ```
 

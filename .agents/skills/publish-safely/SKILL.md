@@ -11,7 +11,7 @@ description: Share or publish a family archive without exposing living people. U
 |---|---|
 | Close relatives | Send `dist/family-archive.html`. It is one file, it opens anywhere and calls no website. Whoever has it can pass it on: say so. |
 | A few people, online | A place that asks for a sign-in. A secret address is not a lock. |
-| Everyone | Only a version without the living: `python3 -m provato build public.html --public-from=<id of a dead ancestor>` |
+| Everyone | Only a version without the living: `python3 -m agentic_family_tree build public.html --public-from=<id of a dead ancestor>` |
 
 Never make the repository with `data/` public, not even after deleting the folder: Git remembers every version.
 

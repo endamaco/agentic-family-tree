@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from provato import Archive, RuleBroken  # noqa: E402
+from agentic_family_tree import Archive, RuleBroken  # noqa: E402
 
 if __name__ == "__main__":
     if len(sys.argv) != 2:
