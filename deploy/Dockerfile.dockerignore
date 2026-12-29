@@ -1,0 +1,18 @@
+# Everything stays out, except what the site needs. data/private/ never goes in.
+*
+!agentic_family_tree/
+!tools/build.py
+!site/
+!data/
+!media/
+!example/
+!server/package.json
+!server/package-lock.json
+!server/src/
+!server/public/
+data/private/
+site/data.js
+site/own-map.js
+site/media/
+**/__pycache__/
+**/node_modules/

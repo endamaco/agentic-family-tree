@@ -74,6 +74,8 @@ If you had changed the program too, the two changes are joined. When they clash,
 
 `dist/family-archive.html` is the whole archive in one file, which you can send to a relative. It shows the names of living people. To publish it for everyone, first read the skill [`publish-safely`](../.agents/skills/publish-safely/SKILL.md).
 
+If you want relatives to sign in and always find the latest version, there is an [online site for the family only](online-site.md).
+
 ## If something goes wrong
 
 - **“The archive breaks its own rules”**: the message says which record and which rule. Nothing was built. Ask the agent to fix the record, not the rule.

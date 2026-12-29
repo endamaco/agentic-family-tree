@@ -13,6 +13,7 @@ Gli agenti di IA sono veloci nella storia di famiglia, e altrettanto veloci a in
 ## Che cosa c'è
 
 - **Un sito privato in un solo file.** Albero, documenti, cronologia, mappa, racconto e domande aperte. Funziona senza internet, anche sul telefono, in italiano e in inglese.
+- **Un sito per la famiglia, se lo volete.** I parenti entrano con Google, li approvate voi uno per uno, e una chat risponde alle loro domande. Gira su un vostro piccolo server e non spedisce email. [Come si fa](docs/sito-online.md).
 - **I gradi.** Provato, Probabile, Possibile, Irrisolto, Smentito, ognuno con il suo perché. Di ogni antenato si vede l'anello più debole che lo lega a voi.
 - **Il diario, non solo il risultato.** Che cosa si è cercato, che cosa non c'era, le lettere e le risposte, le idee sbagliate: resta tutto, in file semplici e in Git. [Come funziona](docs/working-in-git.md) (in inglese), con le [pagine della famiglia inventata](example/HANDOFF.md) come modello.
 - **Istruzioni e sette skill** che Claude Code, Codex e Antigravity leggono allo stesso modo.
@@ -56,7 +57,7 @@ Il resto delle istruzioni, in inglese: [per cominciare](docs/getting-started.md)
 ## Riservatezza
 
 - Dei viventi si vede solo il nome, e così di chi non si sa se sia morto.
-- Il sito non si collega a niente.
+- Il file unico non si collega a niente. Il sito online non mostra niente prima dell'accesso, e la sua chat lascia fuori i viventi che non sono parenti stretti di chi chiede.
 - Quello che date al vostro agente di IA va all'azienda che lo gestisce: decidete voi che cosa mostrargli.
 
 ## Crediti e licenza

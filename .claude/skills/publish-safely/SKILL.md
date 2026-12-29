@@ -10,7 +10,7 @@ description: Share or publish a family archive without exposing living people. U
 | Who | How |
 |---|---|
 | Close relatives | Send `dist/family-archive.html`. It is one file, it opens anywhere and calls no website. Whoever has it can pass it on: say so. |
-| A few people, online | A place that asks for a sign-in. A secret address is not a lock. |
+| A few people, online | The site with a sign-in: `docs/online-site.md`. A secret address is not a lock. Before the chat is turned on, tell the owner what it sends about living people. |
 | Everyone | Only a version without the living: `python3 -m agentic_family_tree build public.html --public-from=<id of a dead ancestor>` |
 
 Never make the repository with `data/` public, not even after deleting the folder: Git remembers every version.

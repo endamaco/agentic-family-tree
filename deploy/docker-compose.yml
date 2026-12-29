@@ -1,0 +1,37 @@
+# The online site, for the family only. How to use it: docs/online-site.md
+# If you change this file for your server, write its path in engine-keep.txt, so that updates leave it alone.
+name: family-archive
+
+services:
+  archive:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+      args:
+        VERSION: ${VERSION:-local}
+    image: family-archive
+    env_file: .env
+    environment:
+      BASE_URL: ${BASE_URL:-https://${DOMAIN}}
+    volumes:
+      - db:/data
+      - ./state:/state:ro
+    ports:
+      - "127.0.0.1:3100:3100" # only this computer: for a tunnel or a web server you already have
+    restart: unless-stopped
+    mem_limit: 300m
+
+  # Gets the certificate for https by itself. Not needed if you already have a web server or a tunnel.
+  web:
+    image: caddy:2
+    command: caddy reverse-proxy --from ${DOMAIN:-localhost} --to archive:3100
+    volumes:
+      - caddy:/data
+    ports:
+      - "80:80"
+      - "443:443"
+    restart: unless-stopped
+
+volumes:
+  db:
+  caddy:

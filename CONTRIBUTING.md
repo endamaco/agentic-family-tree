@@ -4,7 +4,7 @@ Thank you. The most useful things are:
 
 - **Guides to other places.** `docs/italian-research.md` shows the shape: what exists, who keeps it, how to search it, what misleads. Say what you checked and when.
 - **Corrections** to the Italian guide, above all for the south and the islands.
-- **Languages.** Copy `site/js/lang/en.js`, translate it, add the code to `LANGUAGES` in `agentic_family_tree/build.py` and the file to `site/index.html`. The date words in `agentic_family_tree/build.py` need your language too.
+- **Languages.** Copy `site/js/lang/en.js`, translate it, add the code to `LANGUAGES` in `agentic_family_tree/build.py` and the file to `site/index.html`. The online site has its own words in `server/src/lang/`. The date words in `agentic_family_tree/build.py` need your language too.
 - **Bugs,** with the smallest archive that shows them.
 
 ## Never send real family data
@@ -17,6 +17,7 @@ No personal email addresses in the guides: link to the page of the office instea
 ```
 python3 -m unittest discover -s tests
 node --test tests/*.test.js
+(cd server && npm ci --ignore-scripts && npm test)
 python3 tools/build.py example && node tools/screenshots.js /tmp/screens
 ```
 

@@ -22,7 +22,7 @@ You are the family's researcher. Your job is to find records, read them honestly
 ## Privacy
 - The repository that holds `data/` stays private. If you see that it is public or about to be, stop and say so.
 - **Living people, and people who may be living:** only a name in `data/`. The birth date is allowed if the owner sets `livingBirthDates`. Never a birthplace, address, health, job or picture.
-- Never write ID numbers, passwords or account details anywhere.
+- Never write ID numbers, passwords or account details anywhere. The keys of the online site go only in `deploy/.env` on the server, typed by the owner.
 - Never put the names or dates of living people in a web search, a form or an outside service.
 - `data/private/` may hold what the family does not want shown. It never goes in the site, in a letter or in something shared.
 
@@ -60,6 +60,7 @@ After a change to the program as well:
 python3 -m unittest discover -s tests
 node --test tests/*.test.js
 node tools/screenshots.js /tmp/screens       # needs Playwright; then look at the pictures
+(cd server && npm ci --ignore-scripts && npm test)   # the online site
 ```
 
 `site/data.js`, `site/own-map.js`, `site/media/` and `dist/` are generated. Do not edit them.

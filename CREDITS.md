@@ -9,6 +9,8 @@
 - Map outlines: [Natural Earth](https://www.naturalearthdata.com/), public domain.
 - Fonts: EB Garamond and Karla, under the SIL Open Font License. The licenses are in `site/fonts/`.
 
+The online site also installs [better-sqlite3](https://github.com/WiseLibs/better-sqlite3), [google-auth-library](https://github.com/googleapis/google-cloud-node-core) and the [Anthropic SDK](https://github.com/anthropics/anthropic-sdk-typescript), and uses [Caddy](https://caddyserver.com/) for https.
+
 **Other projects worth a look**
 
 - [genealogy-harness](https://github.com/grod220/genealogy-harness)

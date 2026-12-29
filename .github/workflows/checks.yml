@@ -15,6 +15,25 @@ jobs:
               exit 1
             fi
           done
+  online-site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22 }
+      - run: npm ci --ignore-scripts && npm test
+        working-directory: server
+      - name: The image starts, answers, and holds nothing private
+        working-directory: deploy
+        run: |
+          if [ ! -e ../data ]; then cp -r ../example/data ../data && cp -r ../example/media ../media; fi
+          mkdir -p ../data/private && echo secret > ../data/private/marker.txt
+          sed 's/^ADMIN_EMAIL=/&a@example.com/; s/^GOOGLE_ID=/&i/; s/^GOOGLE_SECRET=/&s/' env.example > .env
+          docker compose build archive
+          docker compose up -d --wait --no-deps archive
+          test "$(curl -s localhost:3100/health)" = ok
+          test "$(curl -s -o /dev/null -w '%{http_code}' localhost:3100/data.js)" = 401
+          test -z "$(docker compose exec -T archive find /app /data /state -name marker.txt)"
   tests:
     runs-on: ubuntu-latest
     steps:

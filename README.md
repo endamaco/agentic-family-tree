@@ -13,6 +13,7 @@ AI agents are quick at family history, and just as quick at making it up. This p
 ## What you get
 
 - **A private website in one file.** Tree (fan, column, brothers and cousins), documents, timeline, map, story and open questions. It works offline, on a phone too, in English and Italian.
+- **A site for the family, if you want one.** Relatives sign in with Google, you approve each of them, and a chat answers their questions. It runs on your own small server and sends no emails. [How to](docs/online-site.md).
 - **Grades.** Proven, Probable, Possible, Unresolved, Disproven, each with its reason. For any ancestor you see the weakest link between them and you.
 - **The diary, not only the result.** What was searched, what was not there, letters and answers, ideas that turned out wrong: it all stays, in plain files and in Git. [How it works](docs/working-in-git.md), with the [invented family's pages](example/HANDOFF.md) as a model.
 - **Instructions and seven skills** that Claude Code, Codex and Antigravity all read: starting, researching, reading old handwriting, grading evidence, writing to archives, Italian sources, publishing safely.
@@ -43,7 +44,7 @@ When this project improves, `python3 tools/update.py` brings the changes into yo
 
 - Living people appear by name only, and so does anyone whose death is not known.
 - Git refuses to push your data to a repository that anyone can read, once `tools/new.py` has set up your copy.
-- The site makes no network requests.
+- The single file makes no network requests. The online site shows nothing before the sign-in, and its chat leaves out living people who are not close family of whoever asks.
 - What you give your AI agent goes to the company that runs it. Decide what you are happy to share.
 
 ## What it does not do

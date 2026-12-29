@@ -9,12 +9,14 @@ AGENTS.md
 CLAUDE.md
 CREDITS.md
 LICENSE
+deploy/
 docs/
 engine.txt
 example/
 examples/
 agentic_family_tree/
 pyproject.toml
+server/
 site/fonts/
 site/geo/
 site/index.html
