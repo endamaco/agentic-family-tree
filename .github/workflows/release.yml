@@ -1,0 +1,38 @@
+# When the checks pass on main: a new version, its tag and its release notes. CONTRIBUTING.md explains the numbers.
+# This file is not in engine.txt, and it does nothing in a copy of the project.
+name: release
+on:
+  workflow_run:
+    workflows: [checks]
+    types: [completed]
+    branches: [main]
+  pull_request:
+    paths: [".github/release/**", ".github/workflows/release.yml"]
+permissions:
+  contents: read
+jobs:
+  test:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 .github/release/test_release.py
+  release:
+    if: >-
+      github.repository == 'endamaco/agentic-family-tree'
+      && github.event_name == 'workflow_run'
+      && github.event.workflow_run.event == 'push'
+      && github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    concurrency: release
+    permissions:
+      contents: write
+      pull-requests: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.workflow_run.head_sha }}
+          fetch-depth: 0
+      - run: python3 .github/release/release.py
+        env:
+          GH_TOKEN: ${{ github.token }}
