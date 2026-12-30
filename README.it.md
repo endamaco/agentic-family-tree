@@ -18,7 +18,7 @@ Gli agenti di IA sono veloci nella storia di famiglia, e altrettanto veloci a in
 - **Il diario, non solo il risultato.** Che cosa si è cercato, che cosa non c'era, le lettere e le risposte, le idee sbagliate: resta tutto, in file semplici e in Git. [Come funziona](docs/working-in-git.md) (in inglese), con le [pagine della famiglia inventata](example/HANDOFF.md) come modello.
 - **Istruzioni e sette skill** che Claude Code, Codex e Antigravity leggono allo stesso modo.
 - **Una [guida alla ricerca in Italia](docs/ricerca-in-italia.md):** siti, archivi, anni coperti, come cercare, che cosa dice la legge, e una lettera pronta.
-- **Una libreria Python,** un server MCP e un esempio per LangChain. I viventi restano fuori, se non dite altrimenti.
+- **Una libreria Python,** un server MCP e due agenti LangChain: uno risponde a domande sull'archivio, [l'altro fa ricerca](docs/library.md#an-agent-that-does-research) e vi propone quello che trova. I viventi restano fuori, se non dite altrimenti.
 
 ## Provarlo
 

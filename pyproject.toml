@@ -27,7 +27,7 @@ path = "agentic_family_tree/__init__.py"
 
 # Only the program is packed, file by file, so that a build made inside a family's copy never carries the family.
 [tool.hatch.build.targets.sdist]
-only-include = ["agentic_family_tree", "site/index.html", "site/styles.css", "site/fonts", "site/geo", "site/js", "README.md", "LICENSE"]
+only-include = ["agentic_family_tree", "site/index.html", "site/styles.css", "site/fonts", "site/geo", "site/js", "docs/italian-research.md", "README.md", "LICENSE"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["agentic_family_tree"]
@@ -38,3 +38,4 @@ packages = ["agentic_family_tree"]
 "site/fonts" = "agentic_family_tree/_site/fonts"
 "site/geo" = "agentic_family_tree/_site/geo"
 "site/js" = "agentic_family_tree/_site/js"
+"docs/italian-research.md" = "agentic_family_tree/_docs/italian-research.md"

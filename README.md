@@ -18,7 +18,7 @@ AI agents are quick at family history, and just as quick at making it up. This p
 - **The diary, not only the result.** What was searched, what was not there, letters and answers, ideas that turned out wrong: it all stays, in plain files and in Git. [How it works](docs/working-in-git.md), with the [invented family's pages](example/HANDOFF.md) as a model.
 - **Instructions and seven skills** that Claude Code, Codex and Antigravity all read: starting, researching, reading old handwriting, grading evidence, writing to archives, Italian sources, publishing safely.
 - **A [guide to finding your family in Italy](docs/italian-research.md):** which sites and archives, which years, how to search, what the law says about copies, and a letter in Italian ready to send.
-- **A Python library,** an MCP server and a LangChain example. Living people are left out unless you say otherwise.
+- **A Python library,** an MCP server and two LangChain agents: one answers questions about the archive, [one does research](docs/library.md#an-agent-that-does-research) and offers you what it finds. Living people are left out unless you say otherwise.
 
 ![A document with its transcription; doubtful readings are marked.](docs/images/document.png)
 
