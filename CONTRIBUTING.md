@@ -22,3 +22,14 @@ python3 tools/build.py example && node tools/screenshots.js /tmp/screens
 ```
 
 New behavior starts from a test that fails. If you change a skill, copy `.agents/skills` over `.claude/skills`: a test checks that they match.
+
+## Versions
+Every change that reaches `main` and passes the checks becomes a release by itself, with its tag and its notes. Do not change the version by hand. A label on the pull request, put before the merge, chooses which number grows:
+
+| Label | Example | When |
+|---|---|---|
+| none | 1.0.0 → 1.0.1 | a correction, a guide, a translation |
+| `minor` | 1.0.0 → 1.1.0 | something new that breaks nothing |
+| `major` | 1.0.0 → 2.0.0 | an existing archive or program must be changed to keep working |
+
+The notes use the title of the pull request. To say more, add a `## Release note` section to its description, in plain words for whoever uses the project.
