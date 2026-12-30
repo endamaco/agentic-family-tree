@@ -43,12 +43,12 @@ functions = tools(Archive.open("my-family"))
 [`examples/langchain_researcher.py`](../examples/langchain_researcher.py) helps while you build the tree. It takes an open question, checks what was already searched, searches the web, and offers you what it found.
 
 ```
-pip install "git+https://github.com/endamaco/agentic-family-tree" langchain langchain-anthropic
+pip install "git+https://github.com/endamaco/agentic-family-tree" langchain "langchain-anthropic>=1.9.3"
 export ANTHROPIC_API_KEY=...
 python examples/langchain_researcher.py my-family "Who were the parents of Vito Selvani?"
 ```
 
-Without a question it chooses one. The key is paid by use, searches included, and one round makes many calls to the model: `MOST_STEPS` sets the limit. To try it on the invented family, copy `example/` first, because it writes in the folder you give it.
+It needs Python 3.11 or later. Without a question it chooses one. The key is paid by use, searches included, and one round makes many calls to the model: `MOST_STEPS` sets the limit. To try it on the invented family, copy `example/` first, because it writes in the folder you give it.
 
 - **You decide what goes in.** It shows each patch and waits for your yes. It can add records, not change or delete them.
 - **It never writes Proven.** It reads the text of web pages, not the pictures of the originals. What it finds is a lead, or Probable at most, with the address of the page and the words it read. Open the page and compare them.

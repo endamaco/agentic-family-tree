@@ -1,11 +1,11 @@
 """Do a round of family history research with LangChain: search the web, offer leads, keep the diary.
 
-    pip install "git+https://github.com/endamaco/agentic-family-tree" langchain langchain-anthropic
+    pip install "git+https://github.com/endamaco/agentic-family-tree" langchain "langchain-anthropic>=1.9.3"
     export ANTHROPIC_API_KEY=...
     python examples/langchain_researcher.py my-family "Who were the parents of Vito Selvani?"
     python examples/langchain_researcher.py my-family           # it chooses the question
 
-It asks you before it adds anything to the archive, and it never writes Proven: open the record yourself for that.
+It needs Python 3.11 or later. It asks you before it adds anything to the archive, and it never writes Proven: open the record yourself for that.
 Living people are not sent to the model. Each round is paid to the provider of the model, searches included.
 For another provider change brain() and WEB. Under zero data retention use claude-opus-5-5 instead.
 """
