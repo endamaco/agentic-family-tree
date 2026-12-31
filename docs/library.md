@@ -58,6 +58,16 @@ It needs Python 3.11 or later. Without a question it chooses one. The key is pai
 
 It does not read scans. For those, and for longer work, open the archive in Claude Code, Codex or Antigravity: the skills are there.
 
+**With Gemini:** [`examples/langchain_researcher_gemini.py`](../examples/langchain_researcher_gemini.py) does the same round.
+
+```
+pip install "git+https://github.com/endamaco/agentic-family-tree" langchain "langchain-google-genai>=4.6"
+export GOOGLE_API_KEY=...
+python examples/langchain_researcher_gemini.py my-family "Who were the parents of Vito Selvani?"
+```
+
+The key needs billing, because Google Search is not in the free tier. The Gemini API cannot exclude websites from its search, so by default the program searches and reads through tools of its own, which leave out the sites that forbid programs. `--web=native` uses Gemini's own search and page reading instead: fewer calls, but the limit on sites is then only an instruction to the model, and that way has not been run against the real API.
+
 For another framework, `agentic_family_tree.research_tools` has the pieces: `research_tools(archive, approve)`, the `RULES` for the model, `NO_PROGRAMS` (the sites to block) and `living_names(archive, question)`. The web search comes from your model or framework.
 
 ## Over MCP
