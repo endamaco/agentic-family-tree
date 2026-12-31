@@ -217,8 +217,10 @@ export function createApp({ config, users, sessions, settings, budget, google, f
     if (Object.hasOwn(OPEN, `${verb} ${route}`)) return OPEN[`${verb} ${route}`](req, res, url.searchParams);
 
     const user = visitor(req);
+    // Somebody opened a page, by a link or by hand: an address that no longer exists leads back in.
+    const page = verb === 'GET' && !route.includes('.') && (req.headers.accept || '').includes('text/html');
     if (!user) {
-      if (verb === 'GET' && (route === '' || route === 'admin')) return go(res, 302, `${ROOT}login`);
+      if (page || (verb === 'GET' && (route === '' || route === 'admin'))) return go(res, 302, `${ROOT}login`);
       throw new HttpError(401);
     }
     if (route === 'admin' || route.startsWith('admin/')) {
@@ -231,6 +233,7 @@ export function createApp({ config, users, sessions, settings, budget, google, f
     }
     if (verb === 'POST' && route === 'chat') return converse(req, res, user);
     if (route === '') { users.seen(user.id); route = 'index.html'; }
+    if (page && !files.has(route)) return go(res, 302, ROOT);
     if (verb !== 'GET' || !files.has(route)) throw new HttpError(404);
     file(res, files.get(route));
   }

@@ -121,6 +121,15 @@ class Updating(Folder):
         self.update()
         self.assertEqual("mine\n", self.read("tools/a.txt"))
 
+    def test_a_file_no_longer_kept_can_be_taken_even_if_nothing_new_came(self):
+        commit(self.mine, {"tools/a.txt": "mine\n", "engine-keep.txt": "tools/a.txt\n"})
+        commit(self.public, {"tools/a.txt": "theirs\n"})
+        self.update()
+        commit(self.mine, {"engine-keep.txt": ""})
+        self.assertEqual({}, self.update())
+        self.update(take=["tools/"])
+        self.assertEqual("theirs\n", self.read("tools/a.txt"))
+
     def test_a_copy_without_shared_history_does_not_lose_its_changes(self):
         other = self.tmp / "zip"
         other.mkdir()

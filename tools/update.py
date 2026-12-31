@@ -100,9 +100,13 @@ def plan(root, commit, take=()):
             continue
         mine = here.read_bytes() if here.is_file() else None
         before, after = content(base.get(path)), content(new.get(path))
-        if mine == after or (base_commit and before == after):
+        if mine == after:
             continue
-        if inside(path, take) or mine == before:
+        if inside(path, take):
+            changes[path] = after
+        elif base_commit and before == after:
+            continue
+        elif mine == before:
             changes[path] = after
         elif None not in (mine, before, after) and (together := merge_text(mine, before, after)) is not None:
             changes[path] = together
