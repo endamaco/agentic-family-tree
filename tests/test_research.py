@@ -224,6 +224,18 @@ class GeminiProgram(unittest.TestCase):
         read = self.web()["read_page"]
         self.assertIn("error", read.invoke({"url": "https://example.org/a", "look_for": "Vito"}))
 
+    def test_what_gemini_searched_and_opened_by_itself_is_printed(self):
+        from langchain_core.messages import AIMessage
+        calls = [{"queries": ["Selvani 1850"]}, {"urls": ["https://example.org/a", "https://www.ancestry.com/b"]}]
+        message = AIMessage(content=[{"type": "server_tool_call", "name": "web", "args": a} for a in calls],
+                            response_metadata={"grounding_metadata": {"grounding_chunks": [
+                                {"web": {"uri": "https://example.org/page", "title": "example.org"}}]}})
+        said = "\n".join(self.program.web_trace(message))
+        self.assertIn("search: Selvani 1850", said)
+        self.assertIn("read: https://example.org/a", said)
+        self.assertIn("WARNING: a site that forbids programs, asked for by Gemini: https://www.ancestry.com/b", said)
+        self.assertIn("source: example.org https://example.org/page", said)
+
     def test_a_living_name_stops_before_anything_is_sent(self):
         with mock.patch.object(self.program, "ChatGoogleGenerativeAI", side_effect=AssertionError), \
                 self.assertRaisesRegex(SystemExit, "Nora Selvani"):

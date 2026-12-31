@@ -9,7 +9,8 @@
 --web=filtered (the default): searching and reading are tools of this program, so sites that forbid programs are not
     opened and are not offered as sources.
 --web=native: Gemini's own Google Search and URL context. Fewer calls, but the Gemini API cannot exclude domains, so
-    that limit is only an instruction to the model. This way has not been run against the real API.
+    that limit is only an instruction to the model. It prints the searches, pages and sources after Gemini has used
+    them, and points out those on such sites.
 --steps=N: the most calls to the model in one round (20). It limits what a round can cost.
 
 It needs Python 3.11 or later and an API key with billing: Google Search is not in the free tier. It asks you before
@@ -144,6 +145,26 @@ def filtered_web(archive, spent):
     return [tool(search_web), tool(read_page)]
 
 
+def web_trace(message):
+    """With --web=native the searches and pages happen inside Gemini: the lines that tell about them."""
+    lines = []
+    for block in message.content if isinstance(message.content, list) else []:
+        if not isinstance(block, dict) or block.get("type") != "server_tool_call":
+            continue
+        args = block.get("args") or {}
+        lines += [f"  search: {q}" for q in args.get("queries") or []]
+        for url in args.get("urls") or []:
+            lines.append(f"  WARNING: a site that forbids programs, asked for by Gemini: {url}" if blocked(url) else f"  read: {url}")
+        if not args.get("queries") and not args.get("urls"):
+            lines.append(f"  {block.get('name')}: {args}")
+    for chunk in (message.response_metadata.get("grounding_metadata") or {}).get("grounding_chunks") or []:
+        if web := chunk.get("web"):
+            url = real_url(web.get("uri") or "") or web.get("uri")
+            warning = "WARNING: a site that forbids programs, " if blocked(url) or blocked("https://" + (web.get("title") or "")) else ""
+            lines.append(f"  {warning}source: {web.get('title')} {url}")
+    return lines
+
+
 @wrap_model_call
 def combine_tools(request, handler):
     """What Gemini asks for, to use its own web tools together with ours."""
@@ -190,6 +211,8 @@ def main(folder, question=CHOOSE, web="filtered", steps=MOST_STEPS):
                     for call in getattr(message, "tool_calls", []):
                         print(f"- {call['name']}")
                     if message.type == "ai":
+                        for line in web_trace(message):
+                            print(line)
                         use = message.usage_metadata or {}
                         spent.add(use.get("input_tokens"), use.get("output_tokens"))
                         answer, why = message.text or answer, message.response_metadata.get("finish_reason", "")
