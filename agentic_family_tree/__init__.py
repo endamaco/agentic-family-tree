@@ -8,4 +8,4 @@ from .archive import Archive
 from .build import RuleBroken
 
 __all__ = ["Archive", "RuleBroken"]
-__version__ = "1.1.0"
+__version__ = "1.1.1"
