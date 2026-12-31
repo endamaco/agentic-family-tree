@@ -189,3 +189,22 @@ test('Claude is told the language of the archive and its words for the grades', 
   assert.match(text, /Unresolved \(Irrisolto\)/);
   assert.match(text, /una persona vivente/);
 });
+
+test('a follow-up is about whoever was just named, and earlier answers are not disowned', async () => {
+  const history = [{ role: 'user', text: 'Who was in the war?' }, { role: 'assistant', text: 'Vito and a Lattanzi.' }];
+  const { ask, requests } = setup([say('x')]);
+  await ask('Tell me more about the Lattanzi', { history });
+  assert.deepEqual(requests[0].messages.map((m) => m.content), ['Who was in the war?', 'Vito and a Lattanzi.', 'Tell me more about the Lattanzi']);
+  const [{ text }] = requests[0].system;
+  assert.match(text, /The conversation/);
+  assert.match(text, /surname alone .* the person just named/);
+  assert.match(text, /no longer see .* open it again/);
+});
+
+test('Claude is told to keep a fact apart from the kinship, and to search lists with more than one word', async () => {
+  const { ask, requests } = setup([say('x')]);
+  await ask('?');
+  const [{ text }] = requests[0].system;
+  assert.match(text, /grade belongs to what the link or lead claims/);
+  assert.match(text, /search several times, with different words/);
+});
